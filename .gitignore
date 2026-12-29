@@ -1,0 +1,33 @@
+# Python environments
+.venv/
+.venv-profiling/
+venv/
+env/
+
+# Python caches & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Environment variables & secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Private student submission files (keep MSSV/full name out of Git)
+*Submission*.pdf
+*submission*.pdf
+student_info.local.json
+
+# Temporary preview folders
+_tmp_*/
+pdf_preview/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini

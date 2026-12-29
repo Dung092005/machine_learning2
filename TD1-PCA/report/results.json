@@ -1,0 +1,1312 @@
+{
+  "environment": {
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26100-SP0",
+    "numpy": "2.6.0",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "scikit_learn": "1.10.0",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2"
+  },
+  "datasets": {
+    "wine": {
+      "name": "Wine",
+      "source_url": "https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_wine.html",
+      "uci_url": "https://archive.ics.uci.edu/dataset/109/wine",
+      "row_meaning": "Một mẫu rượu vang được phân tích hóa học từ một trong 3 giống nho trồng tại cùng một vùng ở Ý.",
+      "target_names": [
+        "class_0",
+        "class_1",
+        "class_2"
+      ],
+      "feature_names": [
+        "alcohol",
+        "malic_acid",
+        "ash",
+        "alcalinity_of_ash",
+        "magnesium",
+        "total_phenols",
+        "flavanoids",
+        "nonflavanoid_phenols",
+        "proanthocyanins",
+        "color_intensity",
+        "hue",
+        "od280/od315_of_diluted_wines",
+        "proline"
+      ],
+      "quality": {
+        "n_rows": 178,
+        "n_cols": 13,
+        "total_cells": 2314,
+        "missing_cells": 0,
+        "missing_target": 0,
+        "dup_features": 0,
+        "dup_full_rows": 0,
+        "inf_cells": 0,
+        "non_numeric_cols": 0,
+        "negative_cells": 0,
+        "zero_cells": 0,
+        "zero_cols": [],
+        "invalid_labels": 0,
+        "aligned_index": true,
+        "outlier_cells": 21,
+        "outlier_cells_pct": 0.9075194468452895,
+        "outlier_rows": 17,
+        "outlier_rows_pct": 9.55056179775281,
+        "top_outlier_cols": [
+          {
+            "feature": "magnesium",
+            "count": 4,
+            "pct": 2.247191011235955
+          },
+          {
+            "feature": "alcalinity_of_ash",
+            "count": 4,
+            "pct": 2.247191011235955
+          },
+          {
+            "feature": "color_intensity",
+            "count": 4,
+            "pct": 2.247191011235955
+          },
+          {
+            "feature": "malic_acid",
+            "count": 3,
+            "pct": 1.6853932584269662
+          },
+          {
+            "feature": "ash",
+            "count": 3,
+            "pct": 1.6853932584269662
+          }
+        ]
+      },
+      "scale_example": {
+        "min_col": "nonflavanoid_phenols",
+        "min_std": 0.12445334029667937,
+        "min_var": 0.015488633911001078,
+        "min_range": [
+          0.13,
+          0.66
+        ],
+        "max_col": "proline",
+        "max_std": 314.9074742768491,
+        "max_var": 99166.71735542436,
+        "max_range": [
+          278.0,
+          1680.0
+        ],
+        "std_ratio": 2530.3256105955347,
+        "var_ratio": 6402547.695635664
+      },
+      "target": {
+        "task_type": "Multiclass classification (3 classes)",
+        "classes": [
+          {
+            "code": 0,
+            "name": "class_0",
+            "count": 59,
+            "pct": 33.146067415730336
+          },
+          {
+            "code": 1,
+            "name": "class_1",
+            "count": 71,
+            "pct": 39.8876404494382
+          },
+          {
+            "code": 2,
+            "name": "class_2",
+            "count": 48,
+            "pct": 26.96629213483146
+          }
+        ],
+        "mode_name": "class_1",
+        "mode_count": 71,
+        "mode_pct": 39.8876404494382,
+        "imbalance_ratio": 1.4791666666666667
+      },
+      "stats": {
+        "ddof": 1,
+        "summary_table": [
+          {
+            "feature": "alcohol",
+            "mean": 13.000617977528083,
+            "var": 0.6590623278105759,
+            "std": 0.8118265380058575,
+            "min": 11.03,
+            "median": 13.05,
+            "max": 14.83
+          },
+          {
+            "feature": "malic_acid",
+            "mean": 2.336348314606741,
+            "var": 1.2480154034152224,
+            "std": 1.1171460976144627,
+            "min": 0.74,
+            "median": 1.8650000000000002,
+            "max": 5.8
+          },
+          {
+            "feature": "ash",
+            "mean": 2.3665168539325854,
+            "var": 0.07526463530756046,
+            "std": 0.27434400906081485,
+            "min": 1.36,
+            "median": 2.36,
+            "max": 3.23
+          },
+          {
+            "feature": "alcalinity_of_ash",
+            "mean": 19.49494382022472,
+            "var": 11.152686155018092,
+            "std": 3.339563767173505,
+            "min": 10.6,
+            "median": 19.5,
+            "max": 30.0
+          },
+          {
+            "feature": "magnesium",
+            "mean": 99.74157303370787,
+            "var": 203.98933536469244,
+            "std": 14.282483515295665,
+            "min": 70.0,
+            "median": 98.0,
+            "max": 162.0
+          },
+          {
+            "feature": "total_phenols",
+            "mean": 2.295112359550562,
+            "var": 0.39168953532660455,
+            "std": 0.6258510488339893,
+            "min": 0.98,
+            "median": 2.355,
+            "max": 3.88
+          },
+          {
+            "feature": "flavanoids",
+            "mean": 2.0292696629213474,
+            "var": 0.997718672633784,
+            "std": 0.9988586850169467,
+            "min": 0.34,
+            "median": 2.135,
+            "max": 5.08
+          },
+          {
+            "feature": "nonflavanoid_phenols",
+            "mean": 0.36185393258426973,
+            "var": 0.015488633911001078,
+            "std": 0.12445334029667937,
+            "min": 0.13,
+            "median": 0.34,
+            "max": 0.66
+          },
+          {
+            "feature": "proanthocyanins",
+            "mean": 1.5908988764044953,
+            "var": 0.32759466768234624,
+            "std": 0.5723588626747613,
+            "min": 0.41,
+            "median": 1.5550000000000002,
+            "max": 3.58
+          },
+          {
+            "feature": "color_intensity",
+            "mean": 5.058089882022473,
+            "var": 5.374449383491404,
+            "std": 2.318285871822413,
+            "min": 1.28,
+            "median": 4.6899999999999995,
+            "max": 13.0
+          },
+          {
+            "feature": "hue",
+            "mean": 0.9574494382022468,
+            "var": 0.052244960705897285,
+            "std": 0.22857156582982338,
+            "min": 0.48,
+            "median": 0.965,
+            "max": 1.71
+          },
+          {
+            "feature": "od280/od315_of_diluted_wines",
+            "mean": 2.6116853932584254,
+            "var": 0.5040864089379801,
+            "std": 0.7099904287650504,
+            "min": 1.27,
+            "median": 2.78,
+            "max": 4.0
+          },
+          {
+            "feature": "proline",
+            "mean": 746.8932584269663,
+            "var": 99166.71735542436,
+            "std": 314.9074742768491,
+            "min": 278.0,
+            "median": 673.5,
+            "max": 1680.0
+          }
+        ]
+      },
+      "correlation": {
+        "strongest": {
+          "feature_1": "total_phenols",
+          "feature_2": "flavanoids",
+          "r": 0.8645635000951147,
+          "abs_r": 0.8645635000951147
+        },
+        "top_5": [
+          {
+            "feature_1": "total_phenols",
+            "feature_2": "flavanoids",
+            "r": 0.8645635000951147,
+            "abs_r": 0.8645635000951147
+          },
+          {
+            "feature_1": "flavanoids",
+            "feature_2": "od280/od315_of_diluted_wines",
+            "r": 0.787193901866951,
+            "abs_r": 0.787193901866951
+          },
+          {
+            "feature_1": "total_phenols",
+            "feature_2": "od280/od315_of_diluted_wines",
+            "r": 0.6999493647911861,
+            "abs_r": 0.6999493647911861
+          },
+          {
+            "feature_1": "flavanoids",
+            "feature_2": "proanthocyanins",
+            "r": 0.6526917686075153,
+            "abs_r": 0.6526917686075153
+          },
+          {
+            "feature_1": "alcohol",
+            "feature_2": "proline",
+            "r": 0.6437200371782134,
+            "abs_r": 0.6437200371782134
+          }
+        ]
+      },
+      "pca": {
+        "n_samples": 178,
+        "n_features": 13,
+        "z_max_abs_mean": 7.841417902015432e-15,
+        "z_std_min": 0.9999999999999998,
+        "z_std_max": 1.0000000000000004,
+        "pc1_top_loadings": [
+          {
+            "feature": "flavanoids",
+            "loading": 0.42293429671005917,
+            "abs_loading": 0.42293429671005917
+          },
+          {
+            "feature": "total_phenols",
+            "loading": 0.3946608450666305,
+            "abs_loading": 0.3946608450666305
+          },
+          {
+            "feature": "od280/od315_of_diluted_wines",
+            "loading": 0.3761674107387128,
+            "abs_loading": 0.3761674107387128
+          },
+          {
+            "feature": "proanthocyanins",
+            "loading": 0.3134294883076887,
+            "abs_loading": 0.3134294883076887
+          },
+          {
+            "feature": "nonflavanoid_phenols",
+            "loading": -0.29853310295471536,
+            "abs_loading": 0.29853310295471536
+          }
+        ],
+        "explained_variance": [
+          4.73243697758359,
+          2.51108092964513,
+          1.4542418678464648,
+          0.924165866824873,
+          0.8580486765371111,
+          0.6452822124678548,
+          0.5541414662457829,
+          0.35046627494625426,
+          0.29051203269397763,
+          0.2523200103608247,
+          0.2270642817308852,
+          0.16972373898012114,
+          0.10396199182075318
+        ],
+        "explained_variance_ratio": [
+          0.36198848099926323,
+          0.1920749025700898,
+          0.11123630536249964,
+          0.07069030182714021,
+          0.065632936796486,
+          0.04935823319222569,
+          0.042386793226233156,
+          0.02680748948378867,
+          0.022221534047897156,
+          0.019300190939440773,
+          0.017368356899899164,
+          0.012982325756042103,
+          0.007952148898994513
+        ],
+        "cumulative_variance_ratio": [
+          0.36198848099926323,
+          0.554063383569353,
+          0.6652996889318527,
+          0.7359899907589929,
+          0.8016229275554788,
+          0.8509811607477045,
+          0.8933679539739376,
+          0.9201754434577263,
+          0.9423969775056235,
+          0.9616971684450643,
+          0.9790655253449634,
+          0.9920478511010055,
+          1.0
+        ],
+        "first_two_pct": 55.4063383569353,
+        "last_two_pct": 2.0934474655036617,
+        "first_vs_last_ratio": 26.46655302792856,
+        "k_90": 8,
+        "k_90_retained_pct": 92.01754434577263,
+        "k_90_prev_pct": 89.33679539739376,
+        "k_90_reduction_pct": 38.46153846153846,
+        "k_95": 10,
+        "k_95_retained_pct": 96.16971684450642,
+        "k_95_prev_pct": 94.23969775056234,
+        "k_95_reduction_pct": 23.076923076923073,
+        "k_table": [
+          {
+            "k": 2,
+            "Retained (%)": 55.4063383569353,
+            "Lost (%)": 44.5936616430647,
+            "Dim. Reduction (%)": 84.61538461538461,
+            "Ghi chú": "2D plot"
+          },
+          {
+            "k": 3,
+            "Retained (%)": 66.52996889318527,
+            "Lost (%)": 33.47003110681473,
+            "Dim. Reduction (%)": 76.92307692307692,
+            "Ghi chú": ""
+          },
+          {
+            "k": 5,
+            "Retained (%)": 80.16229275554788,
+            "Lost (%)": 19.83770724445212,
+            "Dim. Reduction (%)": 61.53846153846154,
+            "Ghi chú": ""
+          },
+          {
+            "k": 8,
+            "Retained (%)": 92.01754434577263,
+            "Lost (%)": 7.9824556542273655,
+            "Dim. Reduction (%)": 38.46153846153846,
+            "Ghi chú": "≥90% min"
+          },
+          {
+            "k": 10,
+            "Retained (%)": 96.16971684450642,
+            "Lost (%)": 3.830283155493575,
+            "Dim. Reduction (%)": 23.076923076923073,
+            "Ghi chú": "≥95% min"
+          },
+          {
+            "k": 13,
+            "Retained (%)": 100.0,
+            "Lost (%)": 0.0,
+            "Dim. Reduction (%)": 0.0,
+            "Ghi chú": "Full"
+          }
+        ],
+        "centroids_2d": {
+          "class_0": {
+            "pc1_mean": 2.282738794038439,
+            "pc2_mean": 0.9678735624462159,
+            "pc1_std": 0.8067245842578739,
+            "pc2_std": 0.7728367909642297
+          },
+          "class_1": {
+            "pc1_mean": -0.03898598455558116,
+            "pc2_mean": -1.6434834224084196,
+            "pc1_std": 1.25433795253071,
+            "pc2_std": 0.821915243944368
+          },
+          "class_2": {
+            "pc1_mean": -2.748199665517118,
+            "pc2_mean": 1.24130797513898,
+            "pc1_std": 0.6471468236294824,
+            "pc2_std": 0.9399740794774756
+          }
+        }
+      }
+    },
+    "breast_cancer": {
+      "name": "Breast Cancer Wisconsin Diagnostic",
+      "source_url": "https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_breast_cancer.html",
+      "uci_url": "https://archive.ics.uci.edu/dataset/17/breast+cancer+wisconsin+diagnostic",
+      "row_meaning": "Một ca sinh thiết khối u vú được tính toán đặc trưng hình thái nhân tế bào từ ảnh số hóa FNA.",
+      "target_names": [
+        "malignant",
+        "benign"
+      ],
+      "feature_names": [
+        "mean radius",
+        "mean texture",
+        "mean perimeter",
+        "mean area",
+        "mean smoothness",
+        "mean compactness",
+        "mean concavity",
+        "mean concave points",
+        "mean symmetry",
+        "mean fractal dimension",
+        "radius error",
+        "texture error",
+        "perimeter error",
+        "area error",
+        "smoothness error",
+        "compactness error",
+        "concavity error",
+        "concave points error",
+        "symmetry error",
+        "fractal dimension error",
+        "worst radius",
+        "worst texture",
+        "worst perimeter",
+        "worst area",
+        "worst smoothness",
+        "worst compactness",
+        "worst concavity",
+        "worst concave points",
+        "worst symmetry",
+        "worst fractal dimension"
+      ],
+      "quality": {
+        "n_rows": 569,
+        "n_cols": 30,
+        "total_cells": 17070,
+        "missing_cells": 0,
+        "missing_target": 0,
+        "dup_features": 0,
+        "dup_full_rows": 0,
+        "inf_cells": 0,
+        "non_numeric_cols": 0,
+        "negative_cells": 0,
+        "zero_cells": 78,
+        "zero_cols": [
+          {
+            "feature": "mean concavity",
+            "zeros": 13
+          },
+          {
+            "feature": "mean concave points",
+            "zeros": 13
+          },
+          {
+            "feature": "concavity error",
+            "zeros": 13
+          },
+          {
+            "feature": "concave points error",
+            "zeros": 13
+          },
+          {
+            "feature": "worst concavity",
+            "zeros": 13
+          },
+          {
+            "feature": "worst concave points",
+            "zeros": 13
+          }
+        ],
+        "invalid_labels": 0,
+        "aligned_index": true,
+        "outlier_cells": 608,
+        "outlier_cells_pct": 3.5618043350908026,
+        "outlier_rows": 171,
+        "outlier_rows_pct": 30.052724077328648,
+        "top_outlier_cols": [
+          {
+            "feature": "area error",
+            "count": 65,
+            "pct": 11.423550087873462
+          },
+          {
+            "feature": "radius error",
+            "count": 38,
+            "pct": 6.678383128295255
+          },
+          {
+            "feature": "perimeter error",
+            "count": 38,
+            "pct": 6.678383128295255
+          },
+          {
+            "feature": "worst area",
+            "count": 35,
+            "pct": 6.151142355008787
+          },
+          {
+            "feature": "smoothness error",
+            "count": 30,
+            "pct": 5.272407732864675
+          }
+        ]
+      },
+      "scale_example": {
+        "min_col": "fractal dimension error",
+        "min_std": 0.002646070967089195,
+        "min_var": 7.001691562872347e-06,
+        "min_range": [
+          0.0008948,
+          0.02984
+        ],
+        "max_col": "worst area",
+        "max_std": 569.356992669949,
+        "max_var": 324167.38510216837,
+        "max_range": [
+          185.2,
+          4254.0
+        ],
+        "std_ratio": 215170.71905908443,
+        "var_ratio": 46298438340.40344
+      },
+      "target": {
+        "task_type": "Binary classification (2 classes)",
+        "classes": [
+          {
+            "code": 0,
+            "name": "malignant",
+            "count": 212,
+            "pct": 37.25834797891037
+          },
+          {
+            "code": 1,
+            "name": "benign",
+            "count": 357,
+            "pct": 62.74165202108963
+          }
+        ],
+        "mode_name": "benign",
+        "mode_count": 357,
+        "mode_pct": 62.74165202108963,
+        "imbalance_ratio": 1.6839622641509433
+      },
+      "stats": {
+        "ddof": 1,
+        "summary_table": [
+          {
+            "feature": "mean radius",
+            "mean": 14.127291739894563,
+            "var": 12.418920129526722,
+            "std": 3.5240488262120775,
+            "min": 6.981,
+            "median": 13.37,
+            "max": 28.11
+          },
+          {
+            "feature": "mean texture",
+            "mean": 19.28964850615117,
+            "var": 18.49890867905146,
+            "std": 4.301035768166949,
+            "min": 9.71,
+            "median": 18.84,
+            "max": 39.28
+          },
+          {
+            "feature": "mean perimeter",
+            "mean": 91.96903339191566,
+            "var": 590.4404795217704,
+            "std": 24.298981038754906,
+            "min": 43.79,
+            "median": 86.24,
+            "max": 188.5
+          },
+          {
+            "feature": "mean area",
+            "mean": 654.8891036906857,
+            "var": 123843.55431768115,
+            "std": 351.914129181653,
+            "min": 143.5,
+            "median": 551.1,
+            "max": 2501.0
+          },
+          {
+            "feature": "mean smoothness",
+            "mean": 0.096360281195079,
+            "var": 0.0001977997002729028,
+            "std": 0.01406412813767362,
+            "min": 0.05263,
+            "median": 0.09587,
+            "max": 0.1634
+          },
+          {
+            "feature": "mean compactness",
+            "mean": 0.10434098418277686,
+            "var": 0.0027891874004381295,
+            "std": 0.052812757932512194,
+            "min": 0.01938,
+            "median": 0.09263,
+            "max": 0.3454
+          },
+          {
+            "feature": "mean concavity",
+            "mean": 0.08879931581722322,
+            "var": 0.006355247900423129,
+            "std": 0.07971980870789348,
+            "min": 0.0,
+            "median": 0.06154,
+            "max": 0.4268
+          },
+          {
+            "feature": "mean concave points",
+            "mean": 0.048919145869947236,
+            "var": 0.0015056607691635436,
+            "std": 0.038802844859153605,
+            "min": 0.0,
+            "median": 0.0335,
+            "max": 0.2012
+          },
+          {
+            "feature": "mean symmetry",
+            "mean": 0.181161862917399,
+            "var": 0.0007515428211713162,
+            "std": 0.027414281336035715,
+            "min": 0.106,
+            "median": 0.1792,
+            "max": 0.304
+          },
+          {
+            "feature": "mean fractal dimension",
+            "mean": 0.06279760984182778,
+            "var": 4.984872279821283e-05,
+            "std": 0.007060362795084459,
+            "min": 0.04996,
+            "median": 0.06154,
+            "max": 0.09744
+          },
+          {
+            "feature": "radius error",
+            "mean": 0.4051720562390161,
+            "var": 0.07690235187622217,
+            "std": 0.2773127329861039,
+            "min": 0.1115,
+            "median": 0.3242,
+            "max": 2.873
+          },
+          {
+            "feature": "texture error",
+            "mean": 1.2168534270650269,
+            "var": 0.304315949077143,
+            "std": 0.5516483926172023,
+            "min": 0.3602,
+            "median": 1.108,
+            "max": 4.885
+          },
+          {
+            "feature": "perimeter error",
+            "mean": 2.8660592267135288,
+            "var": 4.08789583770081,
+            "std": 2.0218545540421076,
+            "min": 0.757,
+            "median": 2.287,
+            "max": 21.98
+          },
+          {
+            "feature": "area error",
+            "mean": 40.33707908611603,
+            "var": 2069.4315828687345,
+            "std": 45.49100551613181,
+            "min": 6.802,
+            "median": 24.53,
+            "max": 542.2
+          },
+          {
+            "feature": "smoothness error",
+            "mean": 0.007040978910369071,
+            "var": 9.015114003075571e-06,
+            "std": 0.0030025179438390656,
+            "min": 0.001713,
+            "median": 0.00638,
+            "max": 0.03113
+          },
+          {
+            "feature": "compactness error",
+            "mean": 0.025478138840070306,
+            "var": 0.00032070288676061906,
+            "std": 0.017908179325677388,
+            "min": 0.002252,
+            "median": 0.02045,
+            "max": 0.1354
+          },
+          {
+            "feature": "concavity error",
+            "mean": 0.031893716344463946,
+            "var": 0.0009111982378230953,
+            "std": 0.03018606032298841,
+            "min": 0.0,
+            "median": 0.02589,
+            "max": 0.396
+          },
+          {
+            "feature": "concave points error",
+            "mean": 0.011796137082601056,
+            "var": 3.80724191290626e-05,
+            "std": 0.006170285174046869,
+            "min": 0.0,
+            "median": 0.01093,
+            "max": 0.05279
+          },
+          {
+            "feature": "symmetry error",
+            "mean": 0.020542298769771532,
+            "var": 6.833289825212877e-05,
+            "std": 0.008266371528798399,
+            "min": 0.007882,
+            "median": 0.01873,
+            "max": 0.07895
+          },
+          {
+            "feature": "fractal dimension error",
+            "mean": 0.0037949038664323383,
+            "var": 7.001691562872347e-06,
+            "std": 0.002646070967089195,
+            "min": 0.0008948,
+            "median": 0.003187,
+            "max": 0.02984
+          },
+          {
+            "feature": "worst radius",
+            "mean": 16.269189806678394,
+            "var": 23.360224175177606,
+            "std": 4.833241580469323,
+            "min": 7.93,
+            "median": 14.97,
+            "max": 36.04
+          },
+          {
+            "feature": "worst texture",
+            "mean": 25.677223198594014,
+            "var": 37.77648276875665,
+            "std": 6.146257623038319,
+            "min": 12.02,
+            "median": 25.41,
+            "max": 49.54
+          },
+          {
+            "feature": "worst perimeter",
+            "mean": 107.2612126537786,
+            "var": 1129.1308469423748,
+            "std": 33.602542269036356,
+            "min": 50.41,
+            "median": 97.66,
+            "max": 251.2
+          },
+          {
+            "feature": "worst area",
+            "mean": 880.5831282952545,
+            "var": 324167.38510216837,
+            "std": 569.356992669949,
+            "min": 185.2,
+            "median": 686.5,
+            "max": 4254.0
+          },
+          {
+            "feature": "worst smoothness",
+            "mean": 0.13236859402460469,
+            "var": 0.0005213198325267952,
+            "std": 0.022832429404835465,
+            "min": 0.07117,
+            "median": 0.1313,
+            "max": 0.2226
+          },
+          {
+            "feature": "worst compactness",
+            "mean": 0.25426504393673144,
+            "var": 0.024754770743704056,
+            "std": 0.157336488913742,
+            "min": 0.02729,
+            "median": 0.2119,
+            "max": 1.058
+          },
+          {
+            "feature": "worst concavity",
+            "mean": 0.27218848330404205,
+            "var": 0.04352409045926073,
+            "std": 0.2086242806081323,
+            "min": 0.0,
+            "median": 0.2267,
+            "max": 1.252
+          },
+          {
+            "feature": "worst concave points",
+            "mean": 0.11460622319859404,
+            "var": 0.004320740679099743,
+            "std": 0.06573234119594207,
+            "min": 0.0,
+            "median": 0.09993,
+            "max": 0.291
+          },
+          {
+            "feature": "worst symmetry",
+            "mean": 0.29007557117750454,
+            "var": 0.003827583539505928,
+            "std": 0.061867467537518685,
+            "min": 0.1565,
+            "median": 0.2822,
+            "max": 0.6638
+          },
+          {
+            "feature": "worst fractal dimension",
+            "mean": 0.08394581722319855,
+            "var": 0.000326209378248224,
+            "std": 0.018061267348893986,
+            "min": 0.05504,
+            "median": 0.08004,
+            "max": 0.2075
+          }
+        ]
+      },
+      "correlation": {
+        "strongest": {
+          "feature_1": "mean radius",
+          "feature_2": "mean perimeter",
+          "r": 0.9978552814938109,
+          "abs_r": 0.9978552814938109
+        },
+        "top_5": [
+          {
+            "feature_1": "mean radius",
+            "feature_2": "mean perimeter",
+            "r": 0.9978552814938109,
+            "abs_r": 0.9978552814938109
+          },
+          {
+            "feature_1": "worst radius",
+            "feature_2": "worst perimeter",
+            "r": 0.993707916102949,
+            "abs_r": 0.993707916102949
+          },
+          {
+            "feature_1": "mean radius",
+            "feature_2": "mean area",
+            "r": 0.9873571700566127,
+            "abs_r": 0.9873571700566127
+          },
+          {
+            "feature_1": "mean perimeter",
+            "feature_2": "mean area",
+            "r": 0.9865068039913907,
+            "abs_r": 0.9865068039913907
+          },
+          {
+            "feature_1": "worst radius",
+            "feature_2": "worst area",
+            "r": 0.9840145644590742,
+            "abs_r": 0.9840145644590742
+          }
+        ]
+      },
+      "pca": {
+        "n_samples": 569,
+        "n_features": 30,
+        "z_max_abs_mean": 6.530608898805622e-15,
+        "z_std_min": 0.999999999999999,
+        "z_std_max": 1.0000000000000013,
+        "pc1_top_loadings": [
+          {
+            "feature": "mean concave points",
+            "loading": 0.2608537583857403,
+            "abs_loading": 0.2608537583857403
+          },
+          {
+            "feature": "mean concavity",
+            "loading": 0.2584004812487714,
+            "abs_loading": 0.2584004812487714
+          },
+          {
+            "feature": "worst concave points",
+            "loading": 0.25088597121799705,
+            "abs_loading": 0.25088597121799705
+          },
+          {
+            "feature": "mean compactness",
+            "loading": 0.2392853539530007,
+            "abs_loading": 0.2392853539530007
+          },
+          {
+            "feature": "worst perimeter",
+            "loading": 0.23663968074164504,
+            "abs_loading": 0.23663968074164504
+          }
+        ],
+        "explained_variance": [
+          13.304990794374534,
+          5.701374603726137,
+          2.8229101550062246,
+          1.9841275177301998,
+          1.6516332423301177,
+          1.2094822398029692,
+          0.6764088817009051,
+          0.47745625468950903,
+          0.4176287821078174,
+          0.3513108748817334,
+          0.29443315349116483,
+          0.26162116136612085,
+          0.24178242132831343,
+          0.15728614921759293,
+          0.09430069560105575,
+          0.0800034044773767,
+          0.05950361353043177,
+          0.05271142221014766,
+          0.04956470021298157,
+          0.03121426055306632,
+          0.030025663090428353,
+          0.027487711338904375,
+          0.024383691354591036,
+          0.018086793984305318,
+          0.015508527134418535,
+          0.008192037117607279,
+          0.00691261257918453,
+          0.0015921360011976597,
+          0.0007501214127186317,
+          0.00013327905666400165
+        ],
+        "explained_variance_ratio": [
+          0.4427202560752632,
+          0.18971182044033094,
+          0.09393163257431383,
+          0.06602134915470151,
+          0.054957684923462674,
+          0.040245220398833464,
+          0.0225073371298251,
+          0.01588723800021332,
+          0.013896493745591126,
+          0.011689781894131505,
+          0.009797189875980187,
+          0.00870537900737884,
+          0.00804524987196732,
+          0.0052336574549263545,
+          0.0031378321676274004,
+          0.0026620933651523146,
+          0.0019799679253242695,
+          0.0017539594502263562,
+          0.0016492530592251648,
+          0.0010386467483387046,
+          0.0009990964637002532,
+          0.0009146467510543468,
+          0.000811361258899105,
+          0.0006018335666716715,
+          0.0005160423791651866,
+          0.00027258799547750086,
+          0.00023001546250596468,
+          5.297792903809441e-05,
+          2.4960103246876582e-05,
+          4.434827427366902e-06
+        ],
+        "cumulative_variance_ratio": [
+          0.4427202560752632,
+          0.6324320765155942,
+          0.726363709089908,
+          0.7923850582446095,
+          0.8473427431680721,
+          0.8875879635669056,
+          0.9100953006967307,
+          0.925982538696944,
+          0.9398790324425351,
+          0.9515688143366666,
+          0.9613660042126468,
+          0.9700713832200257,
+          0.978116633091993,
+          0.9833502905469194,
+          0.9864881227145468,
+          0.9891502160796991,
+          0.9911301840050234,
+          0.9928841434552498,
+          0.9945333965144749,
+          0.9955720432628137,
+          0.9965711397265139,
+          0.9974857864775682,
+          0.9982971477364674,
+          0.998898981303139,
+          0.9994150236823042,
+          0.9996876116777816,
+          0.9999176271402876,
+          0.9999706050693258,
+          0.9999955651725727,
+          1.0
+        ],
+        "first_two_pct": 63.243207651559416,
+        "last_two_pct": 0.0029394930674243487,
+        "first_vs_last_ratio": 21515.004866799896,
+        "k_90": 7,
+        "k_90_retained_pct": 91.00953006967308,
+        "k_90_prev_pct": 88.75879635669057,
+        "k_90_reduction_pct": 76.66666666666666,
+        "k_95": 10,
+        "k_95_retained_pct": 95.15688143366667,
+        "k_95_prev_pct": 93.98790324425352,
+        "k_95_reduction_pct": 66.66666666666667,
+        "k_table": [
+          {
+            "k": 2,
+            "Retained (%)": 63.243207651559416,
+            "Lost (%)": 36.756792348440584,
+            "Dim. Reduction (%)": 93.33333333333333,
+            "Ghi chú": "2D plot"
+          },
+          {
+            "k": 3,
+            "Retained (%)": 72.6363709089908,
+            "Lost (%)": 27.3636290910092,
+            "Dim. Reduction (%)": 90.0,
+            "Ghi chú": ""
+          },
+          {
+            "k": 5,
+            "Retained (%)": 84.73427431680722,
+            "Lost (%)": 15.265725683192784,
+            "Dim. Reduction (%)": 83.33333333333334,
+            "Ghi chú": ""
+          },
+          {
+            "k": 7,
+            "Retained (%)": 91.00953006967308,
+            "Lost (%)": 8.990469930326924,
+            "Dim. Reduction (%)": 76.66666666666666,
+            "Ghi chú": "≥90% min"
+          },
+          {
+            "k": 8,
+            "Retained (%)": 92.5982538696944,
+            "Lost (%)": 7.401746130305597,
+            "Dim. Reduction (%)": 73.33333333333334,
+            "Ghi chú": ""
+          },
+          {
+            "k": 10,
+            "Retained (%)": 95.15688143366667,
+            "Lost (%)": 4.843118566333331,
+            "Dim. Reduction (%)": 66.66666666666667,
+            "Ghi chú": "≥95% min"
+          },
+          {
+            "k": 30,
+            "Retained (%)": 100.0,
+            "Lost (%)": 0.0,
+            "Dim. Reduction (%)": 0.0,
+            "Ghi chú": "Full"
+          }
+        ],
+        "centroids_2d": {
+          "malignant": {
+            "pc1_mean": 3.7147768785779314,
+            "pc2_mean": -0.5831347272088196,
+            "pc1_std": 3.0277264631612524,
+            "pc2_std": 2.7273393047381242
+          },
+          "benign": {
+            "pc1_mean": -2.2059739447017406,
+            "pc2_mean": 0.34628728898675,
+            "pc1_std": 1.6423007203794382,
+            "pc2_std": 2.089287330744628
+          }
+        }
+      }
+    }
+  },
+  "wine_feature_types": [
+    {
+      "Cột": "alcohol",
+      "dtype": "float64",
+      "Định lượng / Định tính": "Định lượng",
+      "Số / Phân loại": "Số (Numerical)",
+      "Liên tục / Rời rạc": "Liên tục",
+      "Số giá trị duy nhất": 126,
+      "Ý nghĩa": "Nồng độ cồn (% thể tích)"
+    },
+    {
+      "Cột": "malic_acid",
+      "dtype": "float64",
+      "Định lượng / Định tính": "Định lượng",
+      "Số / Phân loại": "Số (Numerical)",
+      "Liên tục / Rời rạc": "Liên tục",
+      "Số giá trị duy nhất": 133,
+      "Ý nghĩa": "Axit malic (g/L)"
+    },
+    {
+      "Cột": "ash",
+      "dtype": "float64",
+      "Định lượng / Định tính": "Định lượng",
+      "Số / Phân loại": "Số (Numerical)",
+      "Liên tục / Rời rạc": "Liên tục",
+      "Số giá trị duy nhất": 79,
+      "Ý nghĩa": "Hàm lượng tro (g/L)"
+    },
+    {
+      "Cột": "alcalinity_of_ash",
+      "dtype": "float64",
+      "Định lượng / Định tính": "Định lượng",
+      "Số / Phân loại": "Số (Numerical)",
+      "Liên tục / Rời rạc": "Liên tục",
+      "Số giá trị duy nhất": 63,
+      "Ý nghĩa": "Độ kiềm của tro"
+    },
+    {
+      "Cột": "magnesium",
+      "dtype": "float64",
+      "Định lượng / Định tính": "Định lượng",
+      "Số / Phân loại": "Số (Numerical)",
+      "Liên tục / Rời rạc": "Liên tục (ghi nhận làm tròn nguyên)",
+      "Số giá trị duy nhất": 53,
+      "Ý nghĩa": "Hàm lượng magiê (mg/L, ghi nhận số nguyên)"
+    },
+    {
+      "Cột": "total_phenols",
+      "dtype": "float64",
+      "Định lượng / Định tính": "Định lượng",
+      "Số / Phân loại": "Số (Numerical)",
+      "Liên tục / Rời rạc": "Liên tục",
+      "Số giá trị duy nhất": 97,
+      "Ý nghĩa": "Tổng hợp chất phenol"
+    },
+    {
+      "Cột": "flavanoids",
+      "dtype": "float64",
+      "Định lượng / Định tính": "Định lượng",
+      "Số / Phân loại": "Số (Numerical)",
+      "Liên tục / Rời rạc": "Liên tục",
+      "Số giá trị duy nhất": 132,
+      "Ý nghĩa": "Hàm lượng flavonoid"
+    },
+    {
+      "Cột": "nonflavanoid_phenols",
+      "dtype": "float64",
+      "Định lượng / Định tính": "Định lượng",
+      "Số / Phân loại": "Số (Numerical)",
+      "Liên tục / Rời rạc": "Liên tục",
+      "Số giá trị duy nhất": 39,
+      "Ý nghĩa": "Phenol không phải flavonoid"
+    },
+    {
+      "Cột": "proanthocyanins",
+      "dtype": "float64",
+      "Định lượng / Định tính": "Định lượng",
+      "Số / Phân loại": "Số (Numerical)",
+      "Liên tục / Rời rạc": "Liên tục",
+      "Số giá trị duy nhất": 101,
+      "Ý nghĩa": "Hàm lượng proanthocyanin"
+    },
+    {
+      "Cột": "color_intensity",
+      "dtype": "float64",
+      "Định lượng / Định tính": "Định lượng",
+      "Số / Phân loại": "Số (Numerical)",
+      "Liên tục / Rời rạc": "Liên tục",
+      "Số giá trị duy nhất": 132,
+      "Ý nghĩa": "Cường độ màu rượu"
+    },
+    {
+      "Cột": "hue",
+      "dtype": "float64",
+      "Định lượng / Định tính": "Định lượng",
+      "Số / Phân loại": "Số (Numerical)",
+      "Liên tục / Rời rạc": "Liên tục",
+      "Số giá trị duy nhất": 78,
+      "Ý nghĩa": "Sắc độ (tỷ lệ độ hấp thụ sáng)"
+    },
+    {
+      "Cột": "od280/od315_of_diluted_wines",
+      "dtype": "float64",
+      "Định lượng / Định tính": "Định lượng",
+      "Số / Phân loại": "Số (Numerical)",
+      "Liên tục / Rời rạc": "Liên tục",
+      "Số giá trị duy nhất": 122,
+      "Ý nghĩa": "Tỷ số OD280/OD315 của rượu pha loãng"
+    },
+    {
+      "Cột": "proline",
+      "dtype": "float64",
+      "Định lượng / Định tính": "Định lượng",
+      "Số / Phân loại": "Số (Numerical)",
+      "Liên tục / Rời rạc": "Liên tục (ghi nhận làm tròn nguyên)",
+      "Số giá trị duy nhất": 121,
+      "Ý nghĩa": "Hàm lượng axit amin proline (mg/L, ghi nhận số nguyên)"
+    },
+    {
+      "Cột": "target (nhãn)",
+      "dtype": "int64",
+      "Định lượng / Định tính": "Định tính",
+      "Số / Phân loại": "Phân loại (Nominal)",
+      "Liên tục / Rời rạc": "Rời rạc (3 lớp không thứ tự)",
+      "Số giá trị duy nhất": 3,
+      "Ý nghĩa": "Giống nho: 0=class_0, 1=class_1, 2=class_2 (mã hóa số nhưng là nhãn)"
+    }
+  ],
+  "bc_feature_groups": [
+    {
+      "Nhóm đặc trưng (×3)": "radius",
+      "3 cột thuộc nhóm": "mean radius, radius error, worst radius",
+      "Kiểu biến": "Định lượng, số, liên tục",
+      "Ý nghĩa": "Bán kính nhân tế bào"
+    },
+    {
+      "Nhóm đặc trưng (×3)": "texture",
+      "3 cột thuộc nhóm": "mean texture, texture error, worst texture",
+      "Kiểu biến": "Định lượng, số, liên tục",
+      "Ý nghĩa": "Độ nhám (độ lệch chuẩn giá trị mức xám)"
+    },
+    {
+      "Nhóm đặc trưng (×3)": "perimeter",
+      "3 cột thuộc nhóm": "mean perimeter, perimeter error, worst perimeter",
+      "Kiểu biến": "Định lượng, số, liên tục",
+      "Ý nghĩa": "Chu vi nhân tế bào"
+    },
+    {
+      "Nhóm đặc trưng (×3)": "area",
+      "3 cột thuộc nhóm": "mean area, area error, worst area",
+      "Kiểu biến": "Định lượng, số, liên tục",
+      "Ý nghĩa": "Diện tích nhân tế bào"
+    },
+    {
+      "Nhóm đặc trưng (×3)": "smoothness",
+      "3 cột thuộc nhóm": "mean smoothness, smoothness error, worst smoothness",
+      "Kiểu biến": "Định lượng, số, liên tục",
+      "Ý nghĩa": "Độ mịn (biến thiên cục bộ của bán kính)"
+    },
+    {
+      "Nhóm đặc trưng (×3)": "compactness",
+      "3 cột thuộc nhóm": "mean compactness, compactness error, worst compactness",
+      "Kiểu biến": "Định lượng, số, liên tục",
+      "Ý nghĩa": "Độ đặc (chu vi^2 / diện tích - 1)"
+    },
+    {
+      "Nhóm đặc trưng (×3)": "concavity",
+      "3 cột thuộc nhóm": "mean concavity, concavity error, worst concavity",
+      "Kiểu biến": "Định lượng, số, liên tục",
+      "Ý nghĩa": "Độ lõm của đường biên"
+    },
+    {
+      "Nhóm đặc trưng (×3)": "concave points",
+      "3 cột thuộc nhóm": "mean concave points, concave points error, worst concave points",
+      "Kiểu biến": "Định lượng, số, liên tục",
+      "Ý nghĩa": "Số điểm lõm trên đường biên"
+    },
+    {
+      "Nhóm đặc trưng (×3)": "symmetry",
+      "3 cột thuộc nhóm": "mean symmetry, symmetry error, worst symmetry",
+      "Kiểu biến": "Định lượng, số, liên tục",
+      "Ý nghĩa": "Độ đối xứng"
+    },
+    {
+      "Nhóm đặc trưng (×3)": "fractal dimension",
+      "3 cột thuộc nhóm": "mean fractal dimension, fractal dimension error, worst fractal dimension",
+      "Kiểu biến": "Định lượng, số, liên tục",
+      "Ý nghĩa": "Chiều fractal của đường biên"
+    }
+  ]
+}
