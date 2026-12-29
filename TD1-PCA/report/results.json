@@ -82,6 +82,100 @@
           }
         ]
       },
+      "quality_before": {
+        "n_rows": 178,
+        "n_cols": 13,
+        "total_cells": 2314,
+        "missing_cells": 0,
+        "missing_target": 0,
+        "dup_features": 0,
+        "dup_full_rows": 0,
+        "inf_cells": 0,
+        "non_numeric_cols": 0,
+        "negative_cells": 0,
+        "zero_cells": 0,
+        "zero_cols": [],
+        "invalid_labels": 0,
+        "aligned_index": true,
+        "outlier_cells": 21,
+        "outlier_cells_pct": 0.9075194468452895,
+        "outlier_rows": 17,
+        "outlier_rows_pct": 9.55056179775281,
+        "top_outlier_cols": [
+          {
+            "feature": "magnesium",
+            "count": 4,
+            "pct": 2.247191011235955
+          },
+          {
+            "feature": "alcalinity_of_ash",
+            "count": 4,
+            "pct": 2.247191011235955
+          },
+          {
+            "feature": "color_intensity",
+            "count": 4,
+            "pct": 2.247191011235955
+          },
+          {
+            "feature": "malic_acid",
+            "count": 3,
+            "pct": 1.6853932584269662
+          },
+          {
+            "feature": "ash",
+            "count": 3,
+            "pct": 1.6853932584269662
+          }
+        ]
+      },
+      "quality_after": {
+        "n_rows": 178,
+        "n_cols": 13,
+        "total_cells": 2314,
+        "missing_cells": 0,
+        "missing_target": 0,
+        "dup_features": 0,
+        "dup_full_rows": 0,
+        "inf_cells": 0,
+        "non_numeric_cols": 0,
+        "negative_cells": 0,
+        "zero_cells": 0,
+        "zero_cols": [],
+        "invalid_labels": 0,
+        "aligned_index": true,
+        "outlier_cells": 21,
+        "outlier_cells_pct": 0.9075194468452895,
+        "outlier_rows": 17,
+        "outlier_rows_pct": 9.55056179775281,
+        "top_outlier_cols": [
+          {
+            "feature": "magnesium",
+            "count": 4,
+            "pct": 2.247191011235955
+          },
+          {
+            "feature": "alcalinity_of_ash",
+            "count": 4,
+            "pct": 2.247191011235955
+          },
+          {
+            "feature": "color_intensity",
+            "count": 4,
+            "pct": 2.247191011235955
+          },
+          {
+            "feature": "malic_acid",
+            "count": 3,
+            "pct": 1.6853932584269662
+          },
+          {
+            "feature": "ash",
+            "count": 3,
+            "pct": 1.6853932584269662
+          }
+        ]
+      },
       "scale_example": {
         "min_col": "nonflavanoid_phenols",
         "min_std": 0.12445334029667937,
@@ -486,6 +580,150 @@
         "worst fractal dimension"
       ],
       "quality": {
+        "n_rows": 569,
+        "n_cols": 30,
+        "total_cells": 17070,
+        "missing_cells": 0,
+        "missing_target": 0,
+        "dup_features": 0,
+        "dup_full_rows": 0,
+        "inf_cells": 0,
+        "non_numeric_cols": 0,
+        "negative_cells": 0,
+        "zero_cells": 78,
+        "zero_cols": [
+          {
+            "feature": "mean concavity",
+            "zeros": 13
+          },
+          {
+            "feature": "mean concave points",
+            "zeros": 13
+          },
+          {
+            "feature": "concavity error",
+            "zeros": 13
+          },
+          {
+            "feature": "concave points error",
+            "zeros": 13
+          },
+          {
+            "feature": "worst concavity",
+            "zeros": 13
+          },
+          {
+            "feature": "worst concave points",
+            "zeros": 13
+          }
+        ],
+        "invalid_labels": 0,
+        "aligned_index": true,
+        "outlier_cells": 608,
+        "outlier_cells_pct": 3.5618043350908026,
+        "outlier_rows": 171,
+        "outlier_rows_pct": 30.052724077328648,
+        "top_outlier_cols": [
+          {
+            "feature": "area error",
+            "count": 65,
+            "pct": 11.423550087873462
+          },
+          {
+            "feature": "radius error",
+            "count": 38,
+            "pct": 6.678383128295255
+          },
+          {
+            "feature": "perimeter error",
+            "count": 38,
+            "pct": 6.678383128295255
+          },
+          {
+            "feature": "worst area",
+            "count": 35,
+            "pct": 6.151142355008787
+          },
+          {
+            "feature": "smoothness error",
+            "count": 30,
+            "pct": 5.272407732864675
+          }
+        ]
+      },
+      "quality_before": {
+        "n_rows": 569,
+        "n_cols": 30,
+        "total_cells": 17070,
+        "missing_cells": 0,
+        "missing_target": 0,
+        "dup_features": 0,
+        "dup_full_rows": 0,
+        "inf_cells": 0,
+        "non_numeric_cols": 0,
+        "negative_cells": 0,
+        "zero_cells": 78,
+        "zero_cols": [
+          {
+            "feature": "mean concavity",
+            "zeros": 13
+          },
+          {
+            "feature": "mean concave points",
+            "zeros": 13
+          },
+          {
+            "feature": "concavity error",
+            "zeros": 13
+          },
+          {
+            "feature": "concave points error",
+            "zeros": 13
+          },
+          {
+            "feature": "worst concavity",
+            "zeros": 13
+          },
+          {
+            "feature": "worst concave points",
+            "zeros": 13
+          }
+        ],
+        "invalid_labels": 0,
+        "aligned_index": true,
+        "outlier_cells": 608,
+        "outlier_cells_pct": 3.5618043350908026,
+        "outlier_rows": 171,
+        "outlier_rows_pct": 30.052724077328648,
+        "top_outlier_cols": [
+          {
+            "feature": "area error",
+            "count": 65,
+            "pct": 11.423550087873462
+          },
+          {
+            "feature": "radius error",
+            "count": 38,
+            "pct": 6.678383128295255
+          },
+          {
+            "feature": "perimeter error",
+            "count": 38,
+            "pct": 6.678383128295255
+          },
+          {
+            "feature": "worst area",
+            "count": 35,
+            "pct": 6.151142355008787
+          },
+          {
+            "feature": "smoothness error",
+            "count": 30,
+            "pct": 5.272407732864675
+          }
+        ]
+      },
+      "quality_after": {
         "n_rows": 569,
         "n_cols": 30,
         "total_cells": 17070,

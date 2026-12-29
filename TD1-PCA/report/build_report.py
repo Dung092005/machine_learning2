@@ -3,10 +3,18 @@
 Public draft (uses placeholders from student_info.json):
     python report/build_report.py
 
-Local private submission copy (do NOT commit to Git):
+Local private solo submission (do NOT commit to Git):
     python report/build_report.py ^
         --name "Nguyen Van A" ^
-        --student-id "20230001" ^
+        --student-id "23BA00001" ^
+        --output report/TD1_PCA_Report_Submission.pdf
+
+Local private pair submission (do NOT commit to Git):
+    python report/build_report.py ^
+        --name "Nguyen Van A" ^
+        --student-id "23BA00001" ^
+        --partner-name "Nguyen Van B" ^
+        --partner-id "23BA00002" ^
         --output report/TD1_PCA_Report_Submission.pdf
 """
 
@@ -17,6 +25,11 @@ import json
 from pathlib import Path
 
 import typst
+
+
+def _is_placeholder(value: str) -> bool:
+    s = value.strip()
+    return "[" in s or "]" in s
 
 
 def main() -> None:
@@ -35,8 +48,16 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Build TD1 PCA PDF report.")
     parser.add_argument("--name", default=None, help="Student 1 full name override")
     parser.add_argument("--student-id", default=None, help="Student 1 ID override")
-    parser.add_argument("--partner-name", default=None, help="Student 2 full name override (empty string to hide)")
-    parser.add_argument("--partner-id", default=None, help="Student 2 ID override (empty string to hide)")
+    parser.add_argument(
+        "--partner-name",
+        default=None,
+        help="Student 2 full name override (omit or pass empty string for solo)",
+    )
+    parser.add_argument(
+        "--partner-id",
+        default=None,
+        help="Student 2 ID override (omit or pass empty string for solo)",
+    )
     parser.add_argument(
         "--output",
         default=str(report_dir / "TD1_PCA_Report.pdf"),
@@ -44,16 +65,34 @@ def main() -> None:
     )
     args = parser.parse_args()
 
-    s1_name = args.name if args.name is not None else info["student_1_name"]
-    s1_id = args.student_id if args.student_id is not None else info["student_1_id"]
-    s2_name = args.partner_name if args.partner_name is not None else info.get("student_2_name", "")
-    s2_id = args.partner_id if args.partner_id is not None else info.get("student_2_id", "")
+    s1_name = (args.name if args.name is not None else info.get("student_1_name", "")).strip()
+    s1_id = (args.student_id if args.student_id is not None else info.get("student_1_id", "")).strip()
+
+    student_1_overridden = args.name is not None or args.student_id is not None
+
+    if args.partner_name is not None:
+        s2_name = args.partner_name.strip()
+    else:
+        raw_s2_name = str(info.get("student_2_name", "")).strip()
+        # Never carry over bracketed partner placeholders when student 1 is specified via CLI
+        s2_name = "" if (student_1_overridden and _is_placeholder(raw_s2_name)) else raw_s2_name
+
+    if args.partner_id is not None:
+        s2_id = args.partner_id.strip()
+    else:
+        raw_s2_id = str(info.get("student_2_id", "")).strip()
+        s2_id = "" if (student_1_overridden and (_is_placeholder(raw_s2_id) or s2_name == "")) else raw_s2_id
+
+    if s2_name == "" and args.partner_id is None:
+        s2_id = ""
 
     is_draft = (
-        "[" in s1_name
-        or "[" in s1_id
-        or s1_name.strip() == ""
-        or s1_id.strip() == ""
+        s1_name == ""
+        or s1_id == ""
+        or _is_placeholder(s1_name)
+        or _is_placeholder(s1_id)
+        or (s2_name != "" and _is_placeholder(s2_name))
+        or (s2_id != "" and _is_placeholder(s2_id))
     )
 
     sys_inputs = {
@@ -73,7 +112,7 @@ def main() -> None:
         root=str(report_dir),
         sys_inputs=sys_inputs,
     )
-    print(f"Compiled PDF: {out_path} ({out_path.stat().st_size:,} bytes) | draft={is_draft}")
+    print(f"Compiled PDF: {out_path} ({out_path.stat().st_size:,} bytes) | draft={is_draft} | pair={bool(s2_name)}")
 
 
 if __name__ == "__main__":
